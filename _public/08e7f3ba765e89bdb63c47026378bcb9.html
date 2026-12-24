@@ -717,50 +717,120 @@ dl.xr-attrs {
   filter: none;
   stroke-width: 0;
 }
-</style><pre class='xr-text-repr-fallback'>&lt;xarray.Dataset&gt; Size: 1kB
-Dimensions:      (time: 5, lat: 3, lon: 4)
+</style><pre class='xr-text-repr-fallback'>&lt;xarray.DataArray &#x27;tos&#x27; (month: 12, lat: 180, lon: 360)&gt; Size: 3MB
+array([[[       nan,        nan,        nan, ...,        nan,
+                nan,        nan],
+        [       nan,        nan,        nan, ...,        nan,
+                nan,        nan],
+        [       nan,        nan,        nan, ...,        nan,
+                nan,        nan],
+        ...,
+        [-1.780786 , -1.780688 , -1.7805718, ..., -1.7809757,
+         -1.7809197, -1.7808627],
+        [-1.7745041, -1.7744204, -1.7743237, ..., -1.77467  ,
+         -1.774626 , -1.7745715],
+        [-1.7691481, -1.7690798, -1.7690051, ..., -1.7693441,
+         -1.7692844, -1.7692182]],
+
+       [[       nan,        nan,        nan, ...,        nan,
+                nan,        nan],
+        [       nan,        nan,        nan, ...,        nan,
+                nan,        nan],
+        [       nan,        nan,        nan, ...,        nan,
+                nan,        nan],
+...
+        [-1.7605033, -1.760397 , -1.7602725, ..., -1.760718 ,
+         -1.7606541, -1.7605885],
+        [-1.7544289, -1.7543424, -1.7542422, ..., -1.754608 ,
+         -1.754559 , -1.7545002],
+        [-1.7492163, -1.749148 , -1.7490736, ..., -1.7494118,
+         -1.7493519, -1.7492864]],
+
+       [[       nan,        nan,        nan, ...,        nan,
+                nan,        nan],
+        [       nan,        nan,        nan, ...,        nan,
+                nan,        nan],
+        [       nan,        nan,        nan, ...,        nan,
+                nan,        nan],
+        ...,
+        [-1.7711828, -1.7710832, -1.7709653, ..., -1.7713748,
+         -1.7713183, -1.7712607],
+        [-1.7648666, -1.7647841, -1.7646879, ..., -1.7650299,
+         -1.7649865, -1.7649331],
+        [-1.759478 , -1.7594113, -1.7593384, ..., -1.7596704,
+         -1.7596117, -1.759547 ]]], shape=(12, 180, 360), dtype=float32)
 Coordinates:
-  * time         (time) datetime64[us] 40B 2018-01-01 2018-01-02 ... 2018-01-05
-  * lat          (lat) float64 24B 25.0 40.0 55.0
-  * lon          (lon) float64 32B -120.0 -100.0 -80.0 -60.0
-Data variables:
-    Temperature  (time, lat, lon) float64 480B 275.1 288.7 278.7 ... 295.2 286.1
-    Pressure     (time, lat, lon) float64 480B 996.9 1.002e+03 ... 995.2</pre><div class='xr-wrap' style='display:none'><div class='xr-header'><div class='xr-obj-type'>xarray.Dataset</div></div><ul class='xr-sections'><li class='xr-section-item'><input id='section-b1f82d4f-65a6-4684-b30d-18b42f5ba523' class='xr-section-summary-in' type='checkbox' disabled /><label for='section-b1f82d4f-65a6-4684-b30d-18b42f5ba523' class='xr-section-summary'>Dimensions:</label><div class='xr-section-inline-details'><ul class='xr-dim-list'><li><span class='xr-has-index'>time</span>: 5</li><li><span class='xr-has-index'>lat</span>: 3</li><li><span class='xr-has-index'>lon</span>: 4</li></ul></div></li><li class='xr-section-item'><input id='section-7cbdb4a5-6b8e-4c8a-b60a-ad02552ebf89' class='xr-section-summary-in' type='checkbox' checked /><label for='section-7cbdb4a5-6b8e-4c8a-b60a-ad02552ebf89' class='xr-section-summary' title='Expand/collapse section'>Coordinates: <span>(3)</span></label><div class='xr-section-inline-details xr-has-toggle-all'></div><input id='attrs-all-ab6117c5-ea9e-4cc8-9ce9-51fae83eff84' class='xr-all-attrs-in' type='checkbox' disabled><label for='attrs-all-ab6117c5-ea9e-4cc8-9ce9-51fae83eff84' title='Show/Hide all attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-all-94a33386-5ea7-402c-b424-6dd04dba67b4' class='xr-all-data-in' type='checkbox'><label for='data-all-94a33386-5ea7-402c-b424-6dd04dba67b4' title='Show/Hide all data reprs'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>time</span></div><div class='xr-var-dims'>(time)</div><div class='xr-var-dtype'>datetime64[us]</div><div class='xr-var-preview xr-preview'>2018-01-01 ... 2018-01-05</div><input id='attrs-6d9c7206-26da-4a9a-b992-61bdd91cab50' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-6d9c7206-26da-4a9a-b992-61bdd91cab50' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-d6ac398f-b026-4631-ae22-4b2fcd8366d2' class='xr-var-data-in' type='checkbox'><label for='data-d6ac398f-b026-4631-ae22-4b2fcd8366d2' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([&#x27;2018-01-01T00:00:00.000000&#x27;, &#x27;2018-01-02T00:00:00.000000&#x27;,
-       &#x27;2018-01-03T00:00:00.000000&#x27;, &#x27;2018-01-04T00:00:00.000000&#x27;,
-       &#x27;2018-01-05T00:00:00.000000&#x27;], dtype=&#x27;datetime64[us]&#x27;)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>lat</span></div><div class='xr-var-dims'>(lat)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>25.0 40.0 55.0</div><input id='attrs-2a04b48c-9ee7-4f4e-ade5-2c29cea0e964' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-2a04b48c-9ee7-4f4e-ade5-2c29cea0e964' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-9734731e-f233-4c95-98ec-1dce38b89b04' class='xr-var-data-in' type='checkbox'><label for='data-9734731e-f233-4c95-98ec-1dce38b89b04' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([25., 40., 55.])</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>lon</span></div><div class='xr-var-dims'>(lon)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>-120.0 -100.0 -80.0 -60.0</div><input id='attrs-a6f785ad-1c5d-4cc8-bd58-8b117c3d897e' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-a6f785ad-1c5d-4cc8-bd58-8b117c3d897e' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-88eaae5d-99fe-4cc2-a3ab-9f1a7a5e34c6' class='xr-var-data-in' type='checkbox'><label for='data-88eaae5d-99fe-4cc2-a3ab-9f1a7a5e34c6' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([-120., -100.,  -80.,  -60.])</pre></div></li></ul></div></li><li class='xr-section-item'><input id='section-42292ad1-5117-46e9-bab2-572cc1f82b63' class='xr-section-summary-in' type='checkbox' checked /><label for='section-42292ad1-5117-46e9-bab2-572cc1f82b63' class='xr-section-summary' title='Expand/collapse section'>Data variables: <span>(2)</span></label><div class='xr-section-inline-details xr-has-toggle-all'></div><input id='attrs-all-718c6b56-68fc-4d7e-afdc-974fcd31fd60' class='xr-all-attrs-in' type='checkbox'><label for='attrs-all-718c6b56-68fc-4d7e-afdc-974fcd31fd60' title='Show/Hide all attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-all-2acb0adc-0e74-4199-ae7e-95c834a27f98' class='xr-all-data-in' type='checkbox'><label for='data-all-2acb0adc-0e74-4199-ae7e-95c834a27f98' title='Show/Hide all data reprs'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span>Temperature</span></div><div class='xr-var-dims'>(time, lat, lon)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>275.1 288.7 278.7 ... 295.2 286.1</div><input id='attrs-bcfc631a-df89-4f3c-9ff0-3e5f82b6b2aa' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-bcfc631a-df89-4f3c-9ff0-3e5f82b6b2aa' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-54d29e36-04bc-4ef5-afb1-62d9cd3d191a' class='xr-var-data-in' type='checkbox'><label for='data-54d29e36-04bc-4ef5-afb1-62d9cd3d191a' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>units</span></dt><dd>kelvin</dd><dt><span>standard_name</span></dt><dd>air_temperature</dd></dl></div><div class='xr-var-data'><pre>array([[[275.08600467, 288.74460306, 278.68347453, 281.83153049],
-        [290.83173368, 285.21976499, 294.59402912, 285.69339528],
-        [283.79392037, 274.02266547, 285.57176805, 281.92737203]],
+  * month    (month) int64 96B 1 2 3 4 5 6 7 8 9 10 11 12
+  * lat      (lat) float64 1kB -89.5 -88.5 -87.5 -86.5 ... 86.5 87.5 88.5 89.5
+  * lon      (lon) float64 3kB 0.5 1.5 2.5 3.5 4.5 ... 356.5 357.5 358.5 359.5
+Attributes: (12/19)
+    cell_measures:  area: areacello
+    cell_methods:   area: mean where sea time: mean
+    comment:        Model data on the 1x1 grid includes values in all cells f...
+    description:    This may differ from &quot;surface temperature&quot; in regions of ...
+    frequency:      mon
+    id:             tos
+    ...             ...
+    time_label:     time-mean
+    time_title:     Temporal mean
+    title:          Sea Surface Temperature
+    type:           real
+    units:          degC
+    variable_id:    tos</pre><div class='xr-wrap' style='display:none'><div class='xr-header'><div class='xr-obj-type'>xarray.DataArray</div><div class='xr-obj-name'>&#x27;tos&#x27;</div><ul class='xr-dim-list'><li><span class='xr-has-index'>month</span>: 12</li><li><span class='xr-has-index'>lat</span>: 180</li><li><span class='xr-has-index'>lon</span>: 360</li></ul></div><ul class='xr-sections'><li class='xr-section-item'><div class='xr-array-wrap'><input id='section-b440095c-90f5-498d-8225-43f6002f7d05' class='xr-array-in' type='checkbox' checked><label for='section-b440095c-90f5-498d-8225-43f6002f7d05' title='Show/hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-array-preview xr-preview'><span>nan nan nan nan nan nan nan ... -1.76 -1.76 -1.76 -1.76 -1.76 -1.76</span></div><div class='xr-array-data'><pre>array([[[       nan,        nan,        nan, ...,        nan,
+                nan,        nan],
+        [       nan,        nan,        nan, ...,        nan,
+                nan,        nan],
+        [       nan,        nan,        nan, ...,        nan,
+                nan,        nan],
+        ...,
+        [-1.780786 , -1.780688 , -1.7805718, ..., -1.7809757,
+         -1.7809197, -1.7808627],
+        [-1.7745041, -1.7744204, -1.7743237, ..., -1.77467  ,
+         -1.774626 , -1.7745715],
+        [-1.7691481, -1.7690798, -1.7690051, ..., -1.7693441,
+         -1.7692844, -1.7692182]],
 
-       [[292.89120233, 285.38969155, 283.30524123, 287.03813291],
-        [284.97539527, 282.98410967, 286.14569864, 283.8080554 ],
-        [276.72398533, 285.26536313, 289.2565404 , 280.80160043]],
+       [[       nan,        nan,        nan, ...,        nan,
+                nan,        nan],
+        [       nan,        nan,        nan, ...,        nan,
+                nan,        nan],
+        [       nan,        nan,        nan, ...,        nan,
+                nan,        nan],
+...
+        [-1.7605033, -1.760397 , -1.7602725, ..., -1.760718 ,
+         -1.7606541, -1.7605885],
+        [-1.7544289, -1.7543424, -1.7542422, ..., -1.754608 ,
+         -1.754559 , -1.7545002],
+        [-1.7492163, -1.749148 , -1.7490736, ..., -1.7494118,
+         -1.7493519, -1.7492864]],
 
-       [[287.17843988, 282.63638389, 277.56292407, 282.9227848 ],
-        [280.00590389, 280.16300777, 279.63100149, 278.30738628],
-        [282.29778283, 288.12369741, 294.57795816, 280.07228653]],
-
-       [[280.45211256, 277.11978651, 279.11483483, 279.96048648],
-        [289.9739619 , 287.20695139, 284.42847552, 286.59912758],
-        [278.82569068, 277.56557913, 282.0849782 , 278.94045646]],
-
-       [[292.54445224, 284.44613055, 284.88197722, 286.3712017 ],
-        [280.74612127, 287.70187022, 280.42591793, 285.99481065],
-        [294.16565302, 280.03622288, 295.19361188, 286.14633418]]])</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>Pressure</span></div><div class='xr-var-dims'>(time, lat, lon)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>996.9 1.002e+03 ... 1.005e+03 995.2</div><input id='attrs-942de590-2e2a-4ac3-99d3-1f5e25de10f5' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-942de590-2e2a-4ac3-99d3-1f5e25de10f5' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-b9411f8f-983d-4926-98ff-0645da080ddb' class='xr-var-data-in' type='checkbox'><label for='data-b9411f8f-983d-4926-98ff-0645da080ddb' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>units</span></dt><dd>hPa</dd><dt><span>standard_name</span></dt><dd>air_pressure</dd></dl></div><div class='xr-var-data'><pre>array([[[ 996.88752369, 1002.36967919,  991.95906912,  996.61349022],
-        [ 998.7276997 ,  999.47312974,  992.0032441 ,  997.84372656],
-        [1005.67027005,  996.42514596, 1003.37551445, 1002.82284953]],
-
-       [[1001.00591922, 1000.68777202,  994.86865528,  998.87943603],
-        [ 994.50195366, 1003.5648068 , 1003.22225352, 1002.38830342],
-        [1004.50718221,  995.65777426, 1000.24184198, 1008.5105143 ]],
-
-       [[ 998.25989173, 1002.0123771 ,  998.49831963, 1007.9387675 ],
-        [ 999.19286448,  991.76342138,  995.35076121, 1005.69830513],
-        [ 985.35812464,  991.21215547,  993.60661772, 1002.51787227]],
-
-       [[1000.32238635, 1006.33723602, 1007.71702613, 1001.48494378],
-        [ 997.58679423, 1003.70022665, 1001.2281488 , 1005.50020621],
-        [ 999.2064204 , 1001.77543914,  989.85936065, 1003.23276087]],
-
-       [[ 994.25579469,  994.52547691,  998.92695351,  996.08887116],
-        [ 994.22246655, 1004.07502802, 1000.77195748,  992.10840345],
-        [1007.8229163 , 1000.56789807, 1005.41921795,  995.22269289]]])</pre></div></li></ul></div></li></ul></div></div>
+       [[       nan,        nan,        nan, ...,        nan,
+                nan,        nan],
+        [       nan,        nan,        nan, ...,        nan,
+                nan,        nan],
+        [       nan,        nan,        nan, ...,        nan,
+                nan,        nan],
+        ...,
+        [-1.7711828, -1.7710832, -1.7709653, ..., -1.7713748,
+         -1.7713183, -1.7712607],
+        [-1.7648666, -1.7647841, -1.7646879, ..., -1.7650299,
+         -1.7649865, -1.7649331],
+        [-1.759478 , -1.7594113, -1.7593384, ..., -1.7596704,
+         -1.7596117, -1.759547 ]]], shape=(12, 180, 360), dtype=float32)</pre></div></div></li><li class='xr-section-item'><input id='section-735084a3-aff6-4102-9127-3c3d6e2562a0' class='xr-section-summary-in' type='checkbox' checked /><label for='section-735084a3-aff6-4102-9127-3c3d6e2562a0' class='xr-section-summary' title='Expand/collapse section'>Coordinates: <span>(3)</span></label><div class='xr-section-inline-details xr-has-toggle-all'></div><input id='attrs-all-5e4cbd0f-bf10-4fb6-a908-785d23b8987f' class='xr-all-attrs-in' type='checkbox'><label for='attrs-all-5e4cbd0f-bf10-4fb6-a908-785d23b8987f' title='Show/Hide all attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-all-171abad2-23e7-4a67-8a90-0d7684b61371' class='xr-all-data-in' type='checkbox'><label for='data-all-171abad2-23e7-4a67-8a90-0d7684b61371' title='Show/Hide all data reprs'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>month</span></div><div class='xr-var-dims'>(month)</div><div class='xr-var-dtype'>int64</div><div class='xr-var-preview xr-preview'>1 2 3 4 5 6 7 8 9 10 11 12</div><input id='attrs-039da233-9610-4655-a7d0-b5cc7dc5782e' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-039da233-9610-4655-a7d0-b5cc7dc5782e' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-b37c3fb3-8b1f-4dc5-9ef0-cb514aabd01d' class='xr-var-data-in' type='checkbox'><label for='data-b37c3fb3-8b1f-4dc5-9ef0-cb514aabd01d' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12])</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>lat</span></div><div class='xr-var-dims'>(lat)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>-89.5 -88.5 -87.5 ... 88.5 89.5</div><input id='attrs-db6cfa56-5eae-485f-879b-7d7927fdce4c' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-db6cfa56-5eae-485f-879b-7d7927fdce4c' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-6989c724-a679-481b-956f-8f74dbc27075' class='xr-var-data-in' type='checkbox'><label for='data-6989c724-a679-481b-956f-8f74dbc27075' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>axis</span></dt><dd>Y</dd><dt><span>bounds</span></dt><dd>lat_bnds</dd><dt><span>long_name</span></dt><dd>latitude</dd><dt><span>standard_name</span></dt><dd>latitude</dd><dt><span>units</span></dt><dd>degrees_north</dd></dl></div><div class='xr-var-data'><pre>array([-89.5, -88.5, -87.5, -86.5, -85.5, -84.5, -83.5, -82.5, -81.5, -80.5,
+       -79.5, -78.5, -77.5, -76.5, -75.5, -74.5, -73.5, -72.5, -71.5, -70.5,
+       -69.5, -68.5, -67.5, -66.5, -65.5, -64.5, -63.5, -62.5, -61.5, -60.5,
+       -59.5, -58.5, -57.5, -56.5, -55.5, -54.5, -53.5, -52.5, -51.5, -50.5,
+       -49.5, -48.5, -47.5, -46.5, -45.5, -44.5, -43.5, -42.5, -41.5, -40.5,
+       -39.5, -38.5, -37.5, -36.5, -35.5, -34.5, -33.5, -32.5, -31.5, -30.5,
+       -29.5, -28.5, -27.5, -26.5, -25.5, -24.5, -23.5, -22.5, -21.5, -20.5,
+       -19.5, -18.5, -17.5, -16.5, -15.5, -14.5, -13.5, -12.5, -11.5, -10.5,
+        -9.5,  -8.5,  -7.5,  -6.5,  -5.5,  -4.5,  -3.5,  -2.5,  -1.5,  -0.5,
+         0.5,   1.5,   2.5,   3.5,   4.5,   5.5,   6.5,   7.5,   8.5,   9.5,
+        10.5,  11.5,  12.5,  13.5,  14.5,  15.5,  16.5,  17.5,  18.5,  19.5,
+        20.5,  21.5,  22.5,  23.5,  24.5,  25.5,  26.5,  27.5,  28.5,  29.5,
+        30.5,  31.5,  32.5,  33.5,  34.5,  35.5,  36.5,  37.5,  38.5,  39.5,
+        40.5,  41.5,  42.5,  43.5,  44.5,  45.5,  46.5,  47.5,  48.5,  49.5,
+        50.5,  51.5,  52.5,  53.5,  54.5,  55.5,  56.5,  57.5,  58.5,  59.5,
+        60.5,  61.5,  62.5,  63.5,  64.5,  65.5,  66.5,  67.5,  68.5,  69.5,
+        70.5,  71.5,  72.5,  73.5,  74.5,  75.5,  76.5,  77.5,  78.5,  79.5,
+        80.5,  81.5,  82.5,  83.5,  84.5,  85.5,  86.5,  87.5,  88.5,  89.5])</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>lon</span></div><div class='xr-var-dims'>(lon)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>0.5 1.5 2.5 ... 357.5 358.5 359.5</div><input id='attrs-40190689-f891-4d56-8d2c-3e0dbe536c6a' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-40190689-f891-4d56-8d2c-3e0dbe536c6a' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-a3d28828-5477-4cdf-b8e7-c4c4fe458cce' class='xr-var-data-in' type='checkbox'><label for='data-a3d28828-5477-4cdf-b8e7-c4c4fe458cce' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>axis</span></dt><dd>X</dd><dt><span>bounds</span></dt><dd>lon_bnds</dd><dt><span>long_name</span></dt><dd>longitude</dd><dt><span>standard_name</span></dt><dd>longitude</dd><dt><span>units</span></dt><dd>degrees_east</dd></dl></div><div class='xr-var-data'><pre>array([  0.5,   1.5,   2.5, ..., 357.5, 358.5, 359.5], shape=(360,))</pre></div></li></ul></div></li><li class='xr-section-item'><input id='section-4791b923-db36-463b-a270-6dcd48042d8a' class='xr-section-summary-in' type='checkbox' /><label for='section-4791b923-db36-463b-a270-6dcd48042d8a' class='xr-section-summary' title='Expand/collapse section'>Attributes: <span>(19)</span></label><div class='xr-section-inline-details'></div><div class='xr-section-details'><dl class='xr-attrs'><dt><span>cell_measures</span></dt><dd>area: areacello</dd><dt><span>cell_methods</span></dt><dd>area: mean where sea time: mean</dd><dt><span>comment</span></dt><dd>Model data on the 1x1 grid includes values in all cells for which ocean cells on the native grid cover more than 52.5 percent of the 1x1 grid cell. This 52.5 percent cutoff was chosen to produce ocean surface area on the 1x1 grid as close as possible to ocean surface area on the native grid, while not introducing fractional cell coverage.</dd><dt><span>description</span></dt><dd>This may differ from &quot;surface temperature&quot; in regions of sea ice or floating ice shelves. For models using conservative temperature as the prognostic field, they should report the top ocean layer as surface potential temperature, which is the same as surface in situ temperature.</dd><dt><span>frequency</span></dt><dd>mon</dd><dt><span>id</span></dt><dd>tos</dd><dt><span>long_name</span></dt><dd>Sea Surface Temperature</dd><dt><span>mipTable</span></dt><dd>Omon</dd><dt><span>out_name</span></dt><dd>tos</dd><dt><span>prov</span></dt><dd>Omon ((isd.003))</dd><dt><span>realm</span></dt><dd>ocean</dd><dt><span>standard_name</span></dt><dd>sea_surface_temperature</dd><dt><span>time</span></dt><dd>time</dd><dt><span>time_label</span></dt><dd>time-mean</dd><dt><span>time_title</span></dt><dd>Temporal mean</dd><dt><span>title</span></dt><dd>Sea Surface Temperature</dd><dt><span>type</span></dt><dd>real</dd><dt><span>units</span></dt><dd>degC</dd><dt><span>variable_id</span></dt><dd>tos</dd></dl></div></li></ul></div></div>
