@@ -12,6 +12,7 @@ Here we will cover:
 2.  Installing conda
 3.  Creating a conda environment
 4.  Useful conda commands
+5.  Setting up a local environment for Pythia Foundations
 
 ## Prerequisites
 
@@ -151,6 +152,24 @@ pip install somepackage
 Things can go wrong with managing package version dependencies this way, so it's best to do this only when necessary, and only in isolated environments. See more info [here in the conda docs](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#pip-in-env).
 :::
 
+## Setting up a local environment for Pythia Foundations
+
+Now that you are familiar with how conda environments work, you can set up an environment on your own computer to run the Pythia Foundations notebooks locally instead of in the browser.
+
+To run **all** of the notebooks in this book, follow the [local setup instructions in *How to Use This Book*](../preamble/how-to-use.md#interacting-with-jupyter-books-locally) to create and activate the `pythia-book-dev` environment from the repository's [`environment.yml`](https://raw.githubusercontent.com/ProjectPythia/pythia-foundations/main/environment.yml) file:
+
+```
+conda env create --yes -f https://raw.githubusercontent.com/ProjectPythia/pythia-foundations/main/environment.yml
+conda activate pythia-book-dev
+```
+
+If you prefer a **smaller environment** for just one section or notebook, you can create one directly with `conda create --name` using the packages listed in each notebook's **Prerequisites** section or in the [per-notebook dependency table](../core/overview.md#local-environment-and-package-dependencies). For example, to run only the NumPy tutorials locally:
+
+```
+conda create --name pythia-numpy python jupyterlab numpy matplotlib
+conda activate pythia-numpy
+```
+
 ---
 
 ## Summary
@@ -163,6 +182,7 @@ We recommend installing {term}`conda` via [Miniforge](https://github.com/conda-f
 
 - [How to Run Python in the Terminal](terminal.md)
 - [How to Run Python in a Jupyter Session](jupyter.md)
+- [Interacting with Jupyter Books locally](../preamble/how-to-use.md#interacting-with-jupyter-books-locally)
 
 ## Additional resources
 

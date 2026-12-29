@@ -14,3 +14,7 @@ Key features of Pandas are the abilities to read in tabular data and to slice an
 :::{note icon=false} ⏱️ Time to learn (cumulative)
 1 hour
 :::
+
+:::{note icon=false} 📦 Packages used in this section
+`pandas`, `pythia-datasets`, and `matplotlib` (used by DataFrame `.plot()` methods), plus `python` and `jupyterlab` for local execution. See [local setup instructions](../preamble/how-to-use.md#interacting-with-jupyter-books-locally) and the [full dependency table](overview.md#local-environment-and-package-dependencies).
+:::

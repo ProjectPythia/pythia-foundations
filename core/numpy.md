@@ -24,3 +24,7 @@ shapes, which can help make your code more efficient by avoiding loops.
 :::{note icon=false} ⏱️ Time to learn (cumulative)
 1 hour 30 minutes
 :::
+
+:::{note icon=false} 📦 Packages used in this section
+`numpy`, `matplotlib` (used in [Intermediate NumPy](./numpy/intermediate-numpy.ipynb)), plus `python` and `jupyterlab` for local execution. See [local setup instructions](../preamble/how-to-use.md#interacting-with-jupyter-books-locally) and the [full dependency table](overview.md#local-environment-and-package-dependencies).
+:::
