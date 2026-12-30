@@ -138,7 +138,13 @@ conda activate pythia-book-dev
 ```
 
 :::{note}
-The list of packages required to run all of Foundations can be viewed by following the [link to the `environment.yml` file above](https://raw.githubusercontent.com/ProjectPythia/pythia-foundations/main/environment.yml).
+The complete list of packages required to run all of Pythia Foundations is defined in [`environment.yml`](https://raw.githubusercontent.com/ProjectPythia/pythia-foundations/main/environment.yml) (installed from {term}`conda-forge`). It includes:
+
+- **Core scientific Python packages**: `numpy`, `matplotlib`, `cartopy`, and `xarray` (with `pandas` installed alongside `xarray`)
+- **Supporting data, plotting, and parallel-computing packages**: `pythia-datasets`, `netcdf4`, `nc-time-axis`, `cftime` (installed with `netcdf4`), `pyproj`, `proj`, `scipy`, `dask`, `ffmpeg`, `graphviz`, and `python-graphviz`
+- **Notebook and book-authoring tools**: `python`, `jupyterlab`, `jupyterlab-myst`, `mystmd`, and `pre-commit`
+
+If you only want to run an individual section or notebook locally, see [Local environment and package dependencies](../core/overview.md#local-environment-and-package-dependencies) for a per-notebook dependency breakdown and instructions for creating a smaller conda environment.
 :::
 
 You should only need to create the environment once (run the first

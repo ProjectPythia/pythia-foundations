@@ -22,3 +22,7 @@ In addition, please note that the geographic-features library used by Cartopy ma
 :::{note icon=false} ⏱️ Time to learn (cumulative)
 40 minutes
 :::
+
+:::{note icon=false} 📦 Packages used in this section
+`cartopy` (with `proj`), `matplotlib`, and `numpy`, plus `python` and `jupyterlab` for local execution. See [local setup instructions](../preamble/how-to-use.md#interacting-with-jupyter-books-locally) and the [full dependency table](overview.md#local-environment-and-package-dependencies).
+:::

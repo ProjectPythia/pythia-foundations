@@ -129,6 +129,37 @@ A great place to start learning about use-cases for domain-specific libraries ac
 attempts to keep track of the domain-specific libraries in these subfields.
 
 
+## Local environment and package dependencies
+
+Running the notebooks in this section on your own computer often requires supporting packages beyond the headline libraries introduced above&mdash;for example, `pythia-datasets` to fetch example files, `netcdf4` and `nc-time-axis` for reading and plotting CESM2 netCDF datasets, `matplotlib` for Pandas and Xarray `.plot()` methods, `scipy`, `ffmpeg` for HTML5 animations, and `graphviz` / `python-graphviz` for visualizing Dask task graphs.
+
+- **Full book environment (recommended)**: Follow [Interacting with Jupyter Books locally](../preamble/how-to-use.md#interacting-with-jupyter-books-locally) to install the complete `pythia-book-dev` environment from [`environment.yml`](https://raw.githubusercontent.com/ProjectPythia/pythia-foundations/main/environment.yml).
+- **Minimal environment for a single section or notebook**: Create a targeted {term}`conda` environment from {term}`conda-forge` with `python`, `jupyterlab`, and the packages listed for your notebook below (see [Installing and Managing Python with Conda](../foundations/conda.md#setting-up-a-local-environment-for-pythia-foundations)). For example, to run the Xarray section locally without Cartopy or Dask graph visualization:
+
+```
+conda create --name pythia-xarray python jupyterlab xarray numpy pandas matplotlib pythia-datasets netcdf4 nc-time-axis
+conda activate pythia-xarray
+```
+
+The table below lists the exact packages used by each Core notebook (all notebooks also require `python` and `jupyterlab` to execute locally; in the Foundational Skills section, [Quickstart: Zero to Python](../foundations/quickstart.ipynb) requires `numpy` and `matplotlib`). In `environment.yml`, `pandas` and `cftime` are installed automatically as dependencies of `xarray` and `netcdf4`, respectively, but should be specified explicitly when creating a minimal environment for Pandas or Data Formats alone.
+
+| Section | Notebook | Direct imports | Supporting runtime packages |
+| --- | --- | --- | --- |
+| [NumPy](numpy.md) | [NumPy Basics](numpy/numpy-basics.ipynb) | `numpy` | &mdash; |
+| [NumPy](numpy.md) | [Intermediate NumPy](numpy/intermediate-numpy.ipynb) | `numpy`, `matplotlib` | &mdash; |
+| [NumPy](numpy.md) | [NumPy Broadcasting](numpy/numpy-broadcasting.ipynb) | `numpy` | &mdash; |
+| [Matplotlib](matplotlib.md) | [Matplotlib Basics](matplotlib/matplotlib-basics.ipynb) | `matplotlib`, `numpy` | &mdash; |
+| [Matplotlib](matplotlib.md) | [Histograms, Pie Charts, and Animations](matplotlib/histograms-piecharts-animation.ipynb) | `matplotlib`, `numpy` | `ffmpeg` (HTML5 animation output) |
+| [Matplotlib](matplotlib.md) | [Annotations, Colorbars, and Custom Layouts](matplotlib/annotations-colorbars-layouts.ipynb) | `matplotlib`, `numpy`, `scipy` | &mdash; |
+| [Cartopy](cartopy.md) | [Cartopy](cartopy/cartopy.ipynb) | `cartopy`, `matplotlib`, `numpy` | `proj` (installed with `cartopy`) |
+| [Datetime](datetime.md) | [Datetime](datetime/datetime.ipynb) | Python standard library (`datetime`, `time`, `zoneinfo`; Python 3.9+) | &mdash; |
+| [Pandas](pandas.md) | [Introduction to Pandas](pandas/pandas.ipynb) | `pandas`, `pythia-datasets` | `matplotlib` (used by `.plot()` methods) |
+| [Data Formats](data-formats.md) | [NetCDF and CF: The Basics](data-formats/netcdf-cf.ipynb) | `netcdf4`, `cftime`, `numpy`, `pyproj` | `proj` (installed with `pyproj`) |
+| [Xarray](xarray.md) | [Introduction to Xarray](xarray/xarray-intro.ipynb) | `xarray`, `numpy`, `pandas`, `pythia-datasets` | `netcdf4`, `matplotlib` |
+| [Xarray](xarray.md) | [Computations and Masks with Xarray](xarray/computation-masking.ipynb) | `xarray`, `numpy`, `matplotlib`, `pythia-datasets` | `netcdf4`, `nc-time-axis` |
+| [Xarray](xarray.md) | [El Niño–Southern Oscillation (ENSO) with Xarray](xarray/enso-xarray.ipynb) | `xarray`, `matplotlib`, `cartopy`, `pythia-datasets` | `netcdf4`, `nc-time-axis`, `numpy` |
+| [Xarray](xarray.md) | [Dask Arrays with Xarray](xarray/dask-arrays-xarray.ipynb) | `dask`, `xarray`, `numpy`, `pythia-datasets` | `netcdf4`, `graphviz`, `python-graphviz` |
+
 ## Tutorials
 
 - [NumPy](numpy.md): Core package for array computing, the workhorse of the Scientific Python stack

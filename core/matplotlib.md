@@ -31,3 +31,7 @@ Currently, Pythia Foundations provides a basic introduction to Matplotlib, as we
 :::{note icon=false} ⏱️ Time to learn (cumulative)
 2 hours
 :::
+
+:::{note icon=false} 📦 Packages used in this section
+`matplotlib`, `numpy`, `scipy` (used in [Annotations, Colorbars, and Custom Layouts](./matplotlib/annotations-colorbars-layouts.ipynb)), and `ffmpeg` (for HTML5 animations in [Histograms, Pie Charts, and Animations](./matplotlib/histograms-piecharts-animation.ipynb)), plus `python` and `jupyterlab` for local execution. See [local setup instructions](../preamble/how-to-use.md#interacting-with-jupyter-books-locally) and the [full dependency table](overview.md#local-environment-and-package-dependencies).
+:::

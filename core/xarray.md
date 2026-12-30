@@ -20,4 +20,8 @@ You should have a basic familiarity with [Numpy arrays](numpy.md) prior to worki
 3 hours
 :::
 
+:::{note icon=false} 📦 Packages used in this section
+`xarray`, `numpy`, `pandas`, `matplotlib`, `pythia-datasets`, `netcdf4`, and `nc-time-axis`, plus `cartopy` (in [ENSO with Xarray](./xarray/enso-xarray.ipynb)), `dask`, `graphviz`, and `python-graphviz` (in [Dask Arrays with Xarray](./xarray/dask-arrays-xarray.ipynb)), and `python` and `jupyterlab` for local execution. See [local setup instructions](../preamble/how-to-use.md#interacting-with-jupyter-books-locally) and the [full dependency table](overview.md#local-environment-and-package-dependencies).
+:::
+
 [xarray home]: https://docs.xarray.dev/en/stable/
